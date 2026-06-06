@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { SectionHeader } from "./Chrome.jsx";
 import { useLanguage } from "../context/LanguageContext.jsx";
-import UserManagementDemo from "./animations/index.js";
+import UserManagementDemo, { TicketManagerDemo } from "./animations/index.js";
 
 export function Experience({ jobs }) {
   const { t } = useLanguage();
@@ -69,6 +69,23 @@ export function Experience({ jobs }) {
                       perform the common CRUD operations (Create, Read, Update, and Delete) for
                       managing employees assigned to corporate clients that handle a high volume of
                       phone numbers.
+                    </p>
+                  </div>
+                </div>
+              )}
+              {job.company === "Invex Bank" && (
+                <div className="tl-demo">
+                  <div className="tl-demo-stage">
+                    <TicketManagerDemo />
+                  </div>
+                  <div className="tl-demo-caption">
+                    <h4 className="tl-demo-title">Ticket Manager Demo</h4>
+                    <p className="tl-demo-desc">
+                      This is a simulation of the ticket management system I designed and built at
+                      Invex Bank. The system handled support cases for Cards & Payments — allowing
+                      agents to search, create, edit and delete tickets in real time. Built with
+                      Java 8 and Spring on the backend, with Oracle DB and Jira driving the
+                      workflow.
                     </p>
                   </div>
                 </div>
