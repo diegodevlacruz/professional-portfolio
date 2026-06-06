@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { SectionHeader } from "./Chrome.jsx";
 import { useLanguage } from "../context/LanguageContext.jsx";
-import UserManagementDemo, { TicketManagerDemo, MonolithToModernDemo, BankNetLookupDemo } from "./animations/index.js";
+import UserManagementDemo, { TicketManagerDemo, MonolithToModernDemo, BankNetLookupDemo, TechnicalLeadDemo } from "./animations/index.js";
 
 export function Experience({ jobs }) {
   const { t } = useLanguage();
@@ -103,6 +103,22 @@ export function Experience({ jobs }) {
                       agents to search, create, edit and delete cases in real time. Built with
                       Java 8 and Spring on the backend, with Oracle DB and Jira driving the
                       workflow.
+                    </p>
+                  </div>
+                </div>
+              )}
+              {job.company === "TATA Consultancy Services" && (
+                <div className="tl-demo">
+                  <div className="tl-demo-stage">
+                    <TechnicalLeadDemo />
+                  </div>
+                  <div className="tl-demo-caption">
+                    <h4 className="tl-demo-title">A Day in the Life of a Technical Lead</h4>
+                    <p className="tl-demo-desc">
+                      This animation walks through the key responsibilities I carried as Technical Lead
+                      at TATA Consultancy Services — gathering business requirements, distributing tasks
+                      across a cross-functional team, unblocking engineers, shipping code alongside the
+                      team, and driving the delivery that compounds into company value.
                     </p>
                   </div>
                 </div>
