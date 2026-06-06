@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { SectionHeader } from "./Chrome.jsx";
 import { useLanguage } from "../context/LanguageContext.jsx";
+import UserManagementDemo from "./animations/index.js";
 
 export function Experience({ jobs }) {
   const { t } = useLanguage();
@@ -55,6 +56,23 @@ export function Experience({ jobs }) {
                   {openIdx === i ? "−" : "+"}
                 </span>
               </button>
+              {job.company === "Praxis" && (
+                <div className="tl-demo">
+                  <div className="tl-demo-stage">
+                    <UserManagementDemo />
+                  </div>
+                  <div className="tl-demo-caption">
+                    <h4 className="tl-demo-title">User Management Demo</h4>
+                    <p className="tl-demo-desc">
+                      This is a simulation of a User Management project I worked on at Telcel. The
+                      system combines backend and frontend technologies — Java 7 and Angular 2 — to
+                      perform the common CRUD operations (Create, Read, Update, and Delete) for
+                      managing employees assigned to corporate clients that handle a high volume of
+                      phone numbers.
+                    </p>
+                  </div>
+                </div>
+              )}
             </li>
           );
         })}

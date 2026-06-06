@@ -480,6 +480,30 @@ ul, ol { list-style: none; }
 /* Collapsed state hides body */
 .tl-item:not(.is-open) .tl-body { display: none; }
 .tl-item:not(.is-open) .tl-line { bottom: -8px; }
+.tl-item:not(.is-open) .tl-demo { display: none; }
+
+/* Animation demo panel */
+.tl-demo { padding: 8px 0 24px 40px; }
+.tl-demo-stage {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border-radius: 6px;
+  overflow: hidden;
+}
+.tl-demo-caption { margin-top: 16px; }
+.tl-demo-title {
+  font-size: 0.95rem;
+  font-weight: 600;
+  margin: 0 0 6px;
+  color: var(--fg);
+}
+.tl-demo-desc {
+  font-size: 0.85rem;
+  line-height: 1.6;
+  color: var(--fg-muted, #888);
+  margin: 0;
+}
 
 /* But the most-recent (current) item should keep body visible even when not open — already default via openIdx 0 */
 
