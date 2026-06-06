@@ -1,4 +1,4 @@
-// TicketManagerDemo.jsx — 19.5s animated ticket management walkthrough for Invex Bank.
+// TicketManagerDemo.jsx — 19.5s animated ticket management walkthrough.
 import React from 'react';
 import { Easing, interpolate, clamp, useTime, Stage } from './animations.jsx';
 
@@ -207,21 +207,24 @@ function Sidebar() {
       }}>
         <div style={{
           width: 36, height: 36, borderRadius: 8,
-          overflow: 'hidden', flexShrink: 0,
+          flexShrink: 0, overflow: 'hidden',
+          background: 'linear-gradient(135deg, #b8505f, #7A1F2B)',
+          display: 'grid', placeItems: 'center',
+          color: '#fff', fontSize: 14, fontWeight: 700,
+          letterSpacing: '0.02em',
           boxShadow: '0 1px 2px rgba(28,21,23,0.10)',
         }}>
-          <img src="/invex-logo.png" alt="invex"
-            style={{ width: '100%', height: '100%', display: 'block', objectFit: 'cover' }}/>
+          S
         </div>
         <div style={{ minWidth: 0, lineHeight: 1.15 }}>
           <div style={{
             fontSize: 9.5, fontWeight: 600, letterSpacing: '0.14em',
             color: TM.muted, textTransform: 'uppercase', marginBottom: 2,
-          }}>Invex</div>
+          }}>Sygno</div>
           <div style={{
             fontWeight: 600, fontSize: 13, color: TM.ink,
             letterSpacing: '-0.01em', whiteSpace: 'nowrap',
-          }}>All in one system</div>
+          }}>Case management</div>
         </div>
       </div>
 
