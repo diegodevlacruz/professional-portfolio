@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { SectionHeader } from "./Chrome.jsx";
 import { useLanguage } from "../context/LanguageContext.jsx";
-import UserManagementDemo, { TicketManagerDemo, MonolithToModernDemo } from "./animations/index.js";
+import UserManagementDemo, { TicketManagerDemo, MonolithToModernDemo, BankNetLookupDemo } from "./animations/index.js";
 
 export function Experience({ jobs }) {
   const { t } = useLanguage();
@@ -103,6 +103,23 @@ export function Experience({ jobs }) {
                       agents to search, create, edit and delete cases in real time. Built with
                       Java 8 and Spring on the backend, with Oracle DB and Jira driving the
                       workflow.
+                    </p>
+                  </div>
+                </div>
+              )}
+              {job.company === "HCL Technologies" && (
+                <div className="tl-demo">
+                  <div className="tl-demo-stage">
+                    <BankNetLookupDemo />
+                  </div>
+                  <div className="tl-demo-caption">
+                    <h4 className="tl-demo-title">Bank Net Customer Lookup Demo</h4>
+                    <p className="tl-demo-desc">
+                      A walkthrough of the customer relationship console I worked on at HCL
+                      Technologies for a banking client. The demo shows the full lookup flow —
+                      browsing the customer ledger, selecting a Platinum-tier account, reviewing
+                      identity and card details, and surfacing an open dispute ticket flagged for
+                      review. Built with Java 17, Spring Boot and React.
                     </p>
                   </div>
                 </div>
