@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { SectionHeader } from "./Chrome.jsx";
 import { useLanguage } from "../context/LanguageContext.jsx";
+import UserManagementDemo, { TicketManagerDemo, MonolithToModernDemo, BankNetLookupDemo, TechnicalLeadDemo } from "./animations/index.js";
 
 export function Experience({ jobs }) {
   const { t } = useLanguage();
@@ -55,6 +56,90 @@ export function Experience({ jobs }) {
                   {openIdx === i ? "−" : "+"}
                 </span>
               </button>
+              {job.company === "Praxis" && (
+                <div className="tl-demo">
+                  <div className="tl-demo-stage">
+                    <UserManagementDemo />
+                  </div>
+                  <div className="tl-demo-caption">
+                    <h4 className="tl-demo-title">User Management Demo</h4>
+                    <p className="tl-demo-desc">
+                      This is a simulation of a User Management project I worked on at Telcel. The
+                      system combines backend and frontend technologies — Java 7 and Angular 2 — to
+                      perform the common CRUD operations (Create, Read, Update, and Delete) for
+                      managing employees assigned to corporate clients that handle a high volume of
+                      phone numbers.
+                    </p>
+                  </div>
+                </div>
+              )}
+              {job.company === "Invex Bank" && (
+                <div className="tl-demo">
+                  <div className="tl-demo-stage">
+                    <MonolithToModernDemo />
+                  </div>
+                  <div className="tl-demo-caption">
+                    <h4 className="tl-demo-title">Monolith → Modern Demo</h4>
+                    <p className="tl-demo-desc">
+                      A walkthrough of the architectural evolution I drove at Invex Bank —
+                      decoupling a legacy monolithic banking platform into independent services.
+                      The animation steps through each upgrade: Java 7 → 8, jQuery → React,
+                      raw JDBC → Spring Data JPA, WAR deploys → Docker, and finally a
+                      full microservices topology running on Kubernetes.
+                    </p>
+                  </div>
+                </div>
+              )}
+              {job.company === "Sygno IT Services" && (
+                <div className="tl-demo">
+                  <div className="tl-demo-stage">
+                    <TicketManagerDemo />
+                  </div>
+                  <div className="tl-demo-caption">
+                    <h4 className="tl-demo-title">Ticket Manager Demo</h4>
+                    <p className="tl-demo-desc">
+                      This is a simulation of a case management system built during my time at
+                      Sygno IT Services. The system handled support tickets end-to-end — allowing
+                      agents to search, create, edit and delete cases in real time. Built with
+                      Java 8 and Spring on the backend, with Oracle DB and Jira driving the
+                      workflow.
+                    </p>
+                  </div>
+                </div>
+              )}
+              {job.company === "TATA Consultancy Services" && (
+                <div className="tl-demo">
+                  <div className="tl-demo-stage">
+                    <TechnicalLeadDemo />
+                  </div>
+                  <div className="tl-demo-caption">
+                    <h4 className="tl-demo-title">A Day in the Life of a Technical Lead</h4>
+                    <p className="tl-demo-desc">
+                      This animation walks through the key responsibilities I carried as Technical Lead
+                      at TATA Consultancy Services — gathering business requirements, distributing tasks
+                      across a cross-functional team, unblocking engineers, shipping code alongside the
+                      team, and driving the delivery that compounds into company value.
+                    </p>
+                  </div>
+                </div>
+              )}
+              {job.company === "HCL Technologies" && (
+                <div className="tl-demo">
+                  <div className="tl-demo-stage">
+                    <BankNetLookupDemo />
+                  </div>
+                  <div className="tl-demo-caption">
+                    <h4 className="tl-demo-title">Bank Net Customer Lookup Demo</h4>
+                    <p className="tl-demo-desc">
+                      A walkthrough of the customer relationship console I worked on at HCL
+                      Technologies for a banking client. The demo shows the full lookup flow —
+                      browsing the customer ledger, selecting a Platinum-tier account, reviewing
+                      identity and card details, and surfacing an open dispute ticket flagged for
+                      review. Built with Java 17, Spring Boot and React.
+                    </p>
+                  </div>
+                </div>
+              )}
             </li>
           );
         })}
